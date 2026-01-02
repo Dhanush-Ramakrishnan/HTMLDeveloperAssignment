@@ -1,0 +1,30 @@
+/* -------------- RESPONSIVE -------------- */
+@media (max-width: 900px) {
+  .nav ul {
+    display: none;
+  }
+  .product-grid,
+  .accordion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 40px 0;
+    text-align: center;
+  }
+
+  .hero-image {
+    position: static;
+    margin: 30px auto 0;
+  }
+
+  .stats-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
